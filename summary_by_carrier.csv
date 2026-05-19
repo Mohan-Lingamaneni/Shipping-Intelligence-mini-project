@@ -1,0 +1,3 @@
+carrier,total_shipments,total_spend,average_quoted_cost,average_billed_cost,average_invoice_variance,on_time_percentage,damage_rate
+UPS,13,241.7,17.09,18.59,1.5,62.0,23.0
+FedEx,12,223.85,17.62,18.65,1.03,92.0,0.0
