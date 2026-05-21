@@ -24,5 +24,5 @@ I built this to get a hands-on look at the exact billing data challenges shippin
 ## Next Steps / Future Improvements
 If I had more time with this data, I'd want to:
 * Replace the hardcoded $1.00 anomaly threshold with a statistical Z-score threshold to catch true statistical outliers.
-* Connect the output `summary_by_carrier.csv` directly to Tableau to build a quick carrier performance dashboard.
+* Connect the output summary_by_carrier.csv directly to Tableau to build a quick carrier performance dashboard.
 * Tie into mock carrier APIs rather than relying entirely on a static CSV.
